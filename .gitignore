@@ -1,0 +1,36 @@
+# Environment files
+.env
+.env.local
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Service account keys
+*.json
+serviceAccountKey.json
+
+# Logs
+*.log
+
+# Test files
+test*.py
+fix_*.py
